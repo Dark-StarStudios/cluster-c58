@@ -1,0 +1,56 @@
+{
+  "Header": {
+    "Countries": "Страны",
+    "Map": "Карта",
+    "Alliances": "Альянсы",
+    "UpTo": "До",
+    "War": "Война"
+  },
+  "Home": {
+    "title": "Главная",
+    "hello": "Привет, {name}!"
+  },
+  "Country_Alliance_detail": {
+    "ColorMap": "Цвет на карте"
+  },
+  "Map":{
+    "Stratos-Omega": "Стратос-Омега",
+    "Hast’shirs": "Хаст'ширы",
+    "Hast’shir Farm" : "Ферма Хаст'широв",
+    "Christofaar": "Кристофаар",
+    "Aruunian Spiral": "Аруунийская спираль",
+    "Lemarium": "Лемариум",
+    "Korfian Zone": "Корфийская зона",
+    "Mornaran Fortress": "Крепость Морнарев",
+    "Temple": "Храм",
+    "Altair Corridor": "Альтаирский Коридор(Ледяной Предел)",
+    "Tarsis Sector": "Сектор Тарсиса",
+    "Sector V-C": "Сектор V-C",
+    "Silicon Corridor": "Кремниевый Коридор",
+    "Unity Star": "Звезда Единства",
+    "Collective Nexus" : "Коллективный Нексус",
+    "Anti-Imperial Axis" : "Анти-Имперская Ось",
+    "Empire of the Christofelites" : "Империя Кристофелитов",
+    "Ortharian Reclamation Government": "Правительство Ортарианского Освобождения",
+    "Korphian Clan Union" : "Корфийский Клановый Союз",
+    "Council of Fractal Regions" : "Совет Фрактальных Регионов",
+    "Silent Bastion" : "Тихий Бастион",
+
+    "Battlefield1" : "Корфийский Клановый Союз атакует Правительство Ортарианского Освобождения",
+    "Battlefield2": "Совет Фрактальных Регионов атакует Тихий Бастион",
+    "Battlefield3": "Военные столкновения между Империей Кристофелитов и Советом Фрактальных Регионов",
+    "Controlled1": "Оккупировано Советом Фрактальных Регионов",
+    "Spaceschipbattle1": "Доминирование флота Правительства Ортарианского Возрождения",
+    "Spaceschipbattle2": "Доминирование флота Совета Фрактальных Регионов",
+
+    "Ortarian Hegemony" : "Ортарианская Гегемония",
+    "Free Waters of Lemaria" : "Свободные Воды Леймарии",
+    "Spectral Democratic Republic" : "Спектральная Демократическая Республика",
+    "Silicon Dominion" : "Кремниевый Доминион",
+    "Christophelite Ortarian Empire": "Кристофелитская Ортарианская Империя",
+    "Confederation of Free Sectors": "Конфедерация Свободных Секторов"
+  },
+  "Footer": {
+    "disclaimer": " — вымышленный звездный кластер, созданный Мастером игры в качестве основной обстановки для кампании его игроков."
+  }
+}

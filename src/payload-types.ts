@@ -69,6 +69,9 @@ export interface Config {
   collections: {
     users: User;
     media: Media;
+    alliances: Alliance;
+    countries: Country;
+    maps: Map;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
@@ -78,6 +81,9 @@ export interface Config {
   collectionsSelect: {
     users: UsersSelect<false> | UsersSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
+    alliances: AlliancesSelect<false> | AlliancesSelect<true>;
+    countries: CountriesSelect<false> | CountriesSelect<true>;
+    maps: MapsSelect<false> | MapsSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
@@ -86,10 +92,10 @@ export interface Config {
   db: {
     defaultIDType: string;
   };
-  fallbackLocale: null;
+  fallbackLocale: ('false' | 'none' | 'null') | false | null | ('en' | 'ru') | ('en' | 'ru')[];
   globals: {};
   globalsSelect: {};
-  locale: null;
+  locale: 'en' | 'ru';
   user: User & {
     collection: 'users';
   };
@@ -161,6 +167,85 @@ export interface Media {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "alliances".
+ */
+export interface Alliance {
+  id: string;
+  /**
+   * ID из URL, напр: anti-imperial_axis
+   */
+  slug: string;
+  name: string;
+  flag: string | Media;
+  colorMap?: string | null;
+  countries: {
+    flag: string | Media;
+    name: string;
+    id?: string | null;
+  }[];
+  leaderList?:
+    | {
+        foto: string | Media;
+        name: string;
+        id?: string | null;
+      }[]
+    | null;
+  info?: string | null;
+  description?: string | null;
+  quote?: string | null;
+  story?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "countries".
+ */
+export interface Country {
+  id: string;
+  /**
+   * ID из URL, напр: anti-imperial_axis
+   */
+  slug: string;
+  name: string;
+  flag: string | Media;
+  colorMap?: string | null;
+  leaderList?:
+    | {
+        foto: string | Media;
+        name: string;
+        id?: string | null;
+      }[]
+    | null;
+  info?: string | null;
+  description?: string | null;
+  quote?: string | null;
+  story?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "maps".
+ */
+export interface Map {
+  id: string;
+  slug: string;
+  map:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  name?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-kv".
  */
 export interface PayloadKv {
@@ -190,6 +275,18 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'media';
         value: string | Media;
+      } | null)
+    | ({
+        relationTo: 'alliances';
+        value: string | Alliance;
+      } | null)
+    | ({
+        relationTo: 'countries';
+        value: string | Country;
+      } | null)
+    | ({
+        relationTo: 'maps';
+        value: string | Map;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -272,6 +369,70 @@ export interface MediaSelect<T extends boolean = true> {
   height?: T;
   focalX?: T;
   focalY?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "alliances_select".
+ */
+export interface AlliancesSelect<T extends boolean = true> {
+  slug?: T;
+  name?: T;
+  flag?: T;
+  colorMap?: T;
+  countries?:
+    | T
+    | {
+        flag?: T;
+        name?: T;
+        id?: T;
+      };
+  leaderList?:
+    | T
+    | {
+        foto?: T;
+        name?: T;
+        id?: T;
+      };
+  info?: T;
+  description?: T;
+  quote?: T;
+  story?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "countries_select".
+ */
+export interface CountriesSelect<T extends boolean = true> {
+  slug?: T;
+  name?: T;
+  flag?: T;
+  colorMap?: T;
+  leaderList?:
+    | T
+    | {
+        foto?: T;
+        name?: T;
+        id?: T;
+      };
+  info?: T;
+  description?: T;
+  quote?: T;
+  story?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "maps_select".
+ */
+export interface MapsSelect<T extends boolean = true> {
+  slug?: T;
+  map?: T;
+  name?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

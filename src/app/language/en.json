@@ -1,0 +1,58 @@
+{
+  "Header": {
+    "Countries": "Countries",
+    "Map": "Map",
+    "Alliances": "Alliances",
+    "UpTo": "Up to",
+    "War": "War"
+  },
+  
+  "Home": {
+    "title": "Home",
+    "hello": "Hello, {name}!"
+  },
+  "Country_Alliance_detail": {
+    "ColorMap": "Color on the map"
+  },
+  "Map":{
+    "Stratos-Omega": "Stratos-Omega",
+    "Hast’shirs": "Hast’shirs",
+    "Hast’shir Farm": "Hast’shir Farm",
+    "Christofaar": "Christofaar",
+    "Aruunian Spiral": "Aruunian Spiral",
+    "Lemarium": "Lemarium",
+    "Korfian Zone": "Korfian Zone",
+    "Mornaran Fortress": "Mornaran Fortress",
+    "Temple": "Temple",
+    "Altair Corridor": "Altair Corridor(Frozen Frontier)",
+    "Tarsis Sector": "Tarsis Sector",
+    "Sector V-C": "Sector V-C",
+    "Silicon Corridor": "Silicon Corridor",
+    "Unity Star": "Unity Star",
+    "Collective Nexus": "Collective Nexus",
+    "Anti-Imperial Axis" : "Anti-Imperial Axis",
+    "Empire of the Christofelites" : "Empire of the Christofelites",
+    "Ortharian Reclamation Government": "Ortharian Reclamation Government",
+    "Korphian Clan Union": "Korphian Clan Union",
+    "Council of Fractal Regions" : "Council of Fractal Regions",
+    "Silent Bastion" : "Silent Bastion",
+
+    "Battlefield1" : "Korphian Clan Union attack Ortharian Reclamation Government",
+    "Battlefield2" : "Council of Fractal Regions attack Silent Bastion",
+    "Battlefield3" : "Military clashes between Empire of the Christofelites and Council of Fractal Regions",
+    "Controlled1" : "Occupied by Council of Fractal Regions",
+    "Spaceschipbattle1": "Dominance of the ships of Ortharian Reclamation Government",
+    "Spaceschipbattle2": "Dominance of the ships of Council of Fractal Regions",
+
+
+    "Ortarian Hegemony": "Ortarian Hegemony",
+    "Free Waters of Lemaria" : "Free Waters of Lemaria",
+    "Spectral Democratic Republic": "Spectral Democratic Republic",
+    "Silicon Dominion": "Silicon Dominion",
+    "Christophelite Ortarian Empire" : "Christophelite Ortarian Empire",
+    "Confederation of Free Sectors": "Confederation of Free Sectors"
+  },
+  "Footer": {
+    "disclaimer": " is a fictional star cluster created by a Game Master as the main setting for his players' campaign."
+  }
+}
