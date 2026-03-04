@@ -40,7 +40,13 @@
     "Battlefield1" : "Korphian Clan Union attack Ortharian Reclamation Government",
     "Battlefield2" : "Council of Fractal Regions attack Silent Bastion",
     "Battlefield3" : "Military clashes between Empire of the Christofelites and Council of Fractal Regions",
+    "Battlefield4" : "Military clashes between Empire of the Christofelites and Space Leviathans",
+    "Battlefield5" : "Ortharian Reclamation Government attack Korphian Clan Union",
+    "Battlefield6": "Council of Fractal Regions attack Empire of the Christofelites",
+    "Battlefield7": "Council of Fractal Regions attack Christophelite Ortarian Empire",
     "Controlled1" : "Occupied by Council of Fractal Regions",
+    "Controlled2" : "Occupied by Korphian Clan Union",
+    "Controlled3" : "Occupied by Ortharian Reclamation Government",
     "Spaceschipbattle1": "Dominance of the ships of Ortharian Reclamation Government",
     "Spaceschipbattle2": "Dominance of the ships of Council of Fractal Regions",
 
